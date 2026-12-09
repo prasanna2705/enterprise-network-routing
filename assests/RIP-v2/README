@@ -1,1 +1,4 @@
 
+RIP v2:	R1 show ip route showing RIP routes (R)	1
+RIP configuration:	R1 show ip protocols	1
+RIP failover:	R1 routing table showing the alternate path after link failure
