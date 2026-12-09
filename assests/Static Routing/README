@@ -1,1 +1,3 @@
-
+Complete topology	:All 3 routers, 3 switches and 6 PCs	
+Static routing:	R1 show ip route showing static routes (S)
+Static connectivity	:PC1 successfully pinging PC3 and PC5
