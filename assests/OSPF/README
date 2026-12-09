@@ -1,1 +1,3 @@
-
+OSPF:	R1 show ip route showing OSPF routes (O)	1
+OSPF neighbours:	R1 show ip ospf neighbor	1
+OSPF failover:	Routing table after link failure
