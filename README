@@ -38,7 +38,7 @@ Each LAN contains two end devices. The three routers are interconnected through 
 
 ### Router-to-Router Links
 
-| Connection | Interface on First Router | Interface on Second Router | Network |
+| Connection | First Router Interface / IP | Second Router Interface / IP | Network |
 |---|---|---|---|
 | R1 ↔ R2 | R1 G0/1 – `10.0.12.1` | R2 G0/0 – `10.0.12.2` | `10.0.12.0/30` |
 | R1 ↔ R3 | R1 G0/2 – `10.0.13.1` | R3 G0/0 – `10.0.13.2` | `10.0.13.0/30` |
@@ -69,6 +69,7 @@ ip route 192.168.30.0 255.255.255.0 10.0.13.2
 ```
 
 **Observations:**
+
 - Routes were manually configured using next-hop IP addresses.
 - Verified remote network reachability through routing tables and ping tests.
 - Simulated a link failure by shutting down an interface.
@@ -89,6 +90,7 @@ network 192.168.10.0
 ```
 
 **Observations:**
+
 - Enabled dynamic route advertisement between routers.
 - Used RIP v2 with classless routing support.
 - Verified learned routes using the `R` route code.
@@ -110,6 +112,7 @@ network 10.0.13.0 0.0.0.3 area 0
 ```
 
 **Observations:**
+
 - Configured OSPF using process ID 1 and Area 0.
 - Established OSPF neighbor adjacencies between connected routers.
 - Verified neighbor states using `show ip ospf neighbor`.
@@ -123,7 +126,7 @@ network 10.0.13.0 0.0.0.3 area 0
 |---|---|---|---|
 | Routing type | Manual | Distance Vector | Link State |
 | Route configuration | Administrator configured | Dynamically learned | Dynamically learned |
-| Metric | Administrative preference / configured route | Hop Count | Cost |
+| Metric | No dynamic metric | Hop Count | Cost |
 | Default Administrative Distance | 1 | 120 | 110 |
 | Network recovery | Requires configured backup route | Route convergence | Route recalculation |
 | Route table code | S | R | O |
