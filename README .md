@@ -22,7 +22,7 @@ Each LAN contains two end devices. The three routers are interconnected through 
 
 ### Topology Overview
 
-![Enterprise Network Topology](assets/enterprise-network-topology.png)
+![Enterprise Network Topology](assests/EnterpriseNetwork_Topology.jpeg)
 
 *Illustrative network architecture. The Packet Tracer implementation is the source of truth for device connections and configurations.*
 
